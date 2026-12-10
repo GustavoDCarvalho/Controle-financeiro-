@@ -1,0 +1,4 @@
+streamlit
+# Necessário para ler o PDF real da Neon (texto em códigos hex + ToUnicode).
+# Sem ele, o PDF real volta vazio; PDFs simples ainda funcionam só com a stdlib.
+pypdf
